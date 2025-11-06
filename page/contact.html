@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacto de Proyectar Construcciones. Solicita un presupuesto o consulta por nuestros servicios de arquitectura y construcción.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/main.css" />
+    <title>Contactos|Proyectar Construcciones</title>
+</head>
+<body>
+
+    <header>                
+        <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+        <div class="container-fluid">
+                <a class="navbar-brand text-light"  href="../index.html" title="Volver al inicio">
+                <img src="../img/logo.webp" alt="Logotipo de Proyectar Construcciones"  title="Proyectar Construcciones"width="30" height="24" class="d-inline-block align-text-top" title="Proyectar Construcciones">
+                Proyectar
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav align-items-end">
+                <li class="nav-item">
+                <a class="nav-link"  href="../index.html" title="Inicio">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link"  href="proyects.html" title="Ver proyectos">Proyectos</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#" title="Contacto y consultas">Contacto</a>
+                </li>                
+            </ul>
+            </div>
+        </div>
+        </nav>
+    </header>    
+    
+    <main>
+    <h1 class="title text-center">Contacto</h1> 
+
+    <div class="container"> 
+        <div class="row">
+            
+            <section class="contacto col-12 col-md-6" id="section_contacto"> 
+                <form action="mailto:hola@proyectarconstrucciones.com.ar" method="post" enctype="text/plain">
+                    <div class="campo-form">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre">
+                    </div>
+                    <div class="campo-form">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="campo-form">
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                    <div class="campo-form">
+                        <label for="Consulta">Consulta:</label>
+                        <textarea name="Consulta" id="txtConsulta" rows="5" cols="50" ></textarea>          
+                    </div>
+                    <input id ="btnEnviar" type="button" name="Enviar" value="Enviar">            
+                </form>
+            </section>
+            <section class="ubicacion col-12 col-md-6 text-center">                
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d65293991.49395168!2d-80.65257905845506!3d2.748388810049478!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa7646e97cd4ab1cd%3A0x144ea9ecae20e904!2sProyectar%20Construcciones!5e0!3m2!1ses-419!2sar!4v1759964835985!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </section>
+        </div>
+    </div>
+</main>
+
+        <footer class="flex-container">
+        <p id="copy">©️ Copyright 2025</p>                       
+    </footer>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+</body>
+</html>
